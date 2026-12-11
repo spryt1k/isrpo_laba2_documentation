@@ -67,8 +67,17 @@ perimeter(a,b,c) — вычисляет периметр треугольник�
 * Возвращает: периметр треугольника (int)
 * Пример вызова: perimeter(3, 4, 5) -> 12
 
-## История изменения проекта
+## Тестирование
 
-* 57b41fc Add new file
-* d078c8d L-03: Docs added
-* 8ba9aeb L-03: Circle and square added
+Модульные тесты для всех четырех фигур находятся в файле `test_geometric_lib.py` и реализованы с использованием стандартной библиотеки `unittest`.
+
+Классы тестов:
+* `CircleTestCase` — тесты функций `area` и `perimeter` модуля `circle.py`
+* `RectangleTestCase` — тесты функций `area` и `perimeter` модуля `rectangle.py`
+* `SquareTestCase` — тесты функций `area` и `perimeter` модуля `square.py`
+* `TriangleTestCase` — тесты функций `area` и `perimeter` модуля `triangle.py`
+
+Запуск тестов:
+```bash
+python3 -m unittest -v test_geometric_lib.py
+```
